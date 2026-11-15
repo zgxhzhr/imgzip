@@ -69,18 +69,12 @@ def compress_one(src, out_dir=None, fmt="JPEG", quality=88, max_edge=0):
     alpha = has_alpha(im)
 
     # 决定输出格式
-    if fmt == "auto":
-        if src_ext == ".png" and alpha:
-            target = "WEBP"
-        elif src_ext == ".png":
-            target = "PNG8"
-        else:
-            target = "JPEG"
-    elif fmt == "keep":
+    if fmt == "keep":
         target = {".png": "PNG8", ".webp": "WEBP"}.get(src_ext, "JPEG")
         if src_ext == ".png" and alpha:
             target = "PNG"
     else:
+        # 显式指定；旧版遗留的 "auto" 之类未知值统一按 JPEG 兜底
         target = fmt.upper()
 
     ext_map = {
@@ -366,7 +360,6 @@ def gui():
     ttk.Label(opt, text="输出格式").grid(row=0, column=0, sticky="w")
     FMT_MAP = {
         "JPEG（默认）": "JPEG",
-        "自动（按原格式）": "auto",
         "保持原格式": "keep",
         "WebP": "WEBP",
         "PNG（256色）": "PNG8",
