@@ -30,4 +30,4 @@
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MPL-2.0，见 [LICENSE](LICENSE)。
