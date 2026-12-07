@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "本机批量图片压缩"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "批量图片压缩工具"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "ImgZip"
+    }
+  ]
+}
