@@ -62,7 +62,7 @@ python -m venv .venv
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。
+MPL-2.0，见 [LICENSE](LICENSE)。
 
 ## HarmonyOS 版
 
